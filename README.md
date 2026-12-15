@@ -1,4 +1,4 @@
-# 🏥 Ward Vital Sign Anomaly Detector — AI Triage Dashboard
+# 🏥 Patient Vital Sign Anomaly Detector — AI Triage Dashboard
 
 A multi-bed ward monitoring dashboard: every bed streams five vitals
 (Heart Rate, SpO2, Blood Pressure, Temperature, Respiratory Rate), gets
