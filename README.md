@@ -102,7 +102,7 @@ Opens at `http://localhost:8501`.
 
 ---
 
-## Demoing this to hackathon judges (90-second script)
+## Demo (90-second script)
 
 1. **Land on the entrance screen** — the pitch is about ward-level triage,
    not a single monitor. Click **Start Ward Monitoring** (Simulated ward,
